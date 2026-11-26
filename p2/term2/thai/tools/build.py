@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""สร้างเกมอ่านจับใจความ ภาษาพาที ป.2 เทอมปลาย จากคลังคำถามใน questions.py
+"""สร้างเกมภาษาไทย ป.2 เทอมปลาย: ภาษาพาที (questions.py) และหลักภาษาไทย เล่ม 3 (questions_book3.py)
 
 ใช้เกมสังคม เล่ม 4 ชุด 1 เป็นต้นแบบ (ธีม รูปน้องแมว เสียง เหมือนกันทุกเกม)
 แล้วเพิ่มบรรทัด "รู้ไหม" อธิบายคำตอบหลังกดยืนยัน
@@ -16,6 +16,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..",
 TEMPLATE = os.path.join(ROOT, "p2/term1/social/book4/g2-social-book4-set1.html")
 sys.path.insert(0, os.path.dirname(__file__))
 from questions import SETS  # noqa: E402
+from questions_book3 import SETS as SETS_BOOK3  # noqa: E402
 
 
 def sub_once(text, old, new):
@@ -53,6 +54,9 @@ def patch_template(t):
                  "      exLine.textContent = `💡 ${item.question.explain}`;\n"
                  "      div.appendChild(exLine);\n    }\n")
     t = sub_once(t, "0 = เล่นทุกข้อ (ตอนนี้ 57 ข้อ)", "0 = เล่นทุกข้อ")
+    # ข้อเรียงลำดับเหตุการณ์ ขึ้นบรรทัดใหม่ทีละเหตุการณ์ (\n ในคำถาม)
+    t = sub_once(t, ".question-text{\n  font-size: 24px;",
+                 ".question-text{\n  white-space: pre-line;\n  font-size: 24px;")
     return t
 
 
@@ -84,7 +88,7 @@ def build(base, s):
 def main():
     with open(TEMPLATE, encoding="utf-8") as f:
         base = patch_template(f.read())
-    for s in SETS:
+    for s in SETS + SETS_BOOK3:
         build(base, s)
 
 
