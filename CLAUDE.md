@@ -33,6 +33,7 @@ p{ชั้น}/term{1|2}/{วิชา}/{เล่มหรือหน่ว�
 | `p2/term2/thai/phathi` | ภาษาพาที ป.2 เทอมปลาย อ่านจับใจความ บทที่ 1–12 (น้ำใส ใจหาย ครัวป่า กลัวทำไม ชีวิตใหม่ มีน้ำใจ นักคิดสมองใส โลกร้อน รักพ่อ รักแม่ เข็ดแล้ว เด็กดี ชาติของเรา) | ch1–ch12 (สร้างจาก `p2/term2/thai/tools/questions.py` ด้วย `tools/build.py`) |
 | `p2/term2/thai/book3` | หลักภาษาไทย ป.2 เทอมปลาย เล่ม 3 เรื่อง 1–6 (ควบ ว, ควบ ร ล, อักษรนำ, ประวิสรรชนีย์, รร, ประโยค) | set1–set6 (สร้างจาก `p2/term2/thai/tools/questions_book3.py` ด้วย `tools/build.py`) |
 | `p2/term2/science/unit1`–`unit3` | วิทยาศาสตร์ ป.2 เทอมปลาย หน่วย 1 วัตถุ วัสดุ, 2 แสง, 3 ดิน | unit1 set1–set2, unit2 set1, unit3 set1 (สร้างจาก `p2/term2/science/tools/questions.py` ด้วย `tools/build.py`) |
+| `p2/term2/social/buddhism` | พระพุทธศาสนา ป.2 เทอมปลาย เรื่อง 1–3, 7–9 (ศาสนาของฉัน หลักธรรม พุทธประวัติ ศาสนิกชนตัวอย่าง มารยาทชาวพุทธ กตัญญูกตเวที) | set1–set4 (สร้างจาก `p2/term2/social/tools/questions.py` ด้วย `tools/build.py`) |
 | `p2/term2/english/unit4` | ภาษาอังกฤษ Unit 4 Things to Wear | 1 เกม |
 
 ## เพิ่มเกมใหม่ (ต้องทำครบทั้ง 2 ขั้น)
