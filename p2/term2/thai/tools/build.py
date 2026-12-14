@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""สร้างเกมภาษาไทย ป.2 เทอมปลาย: ภาษาพาที (questions.py) และหลักภาษาไทย เล่ม 3 (questions_book3.py)
+"""สร้างเกมภาษาไทย ป.2 เทอมปลาย: ภาษาพาที (questions.py) หลักภาษาไทย เล่ม 3 (questions_book3.py)
+และแก้วจอมแก่น (questions_kaew.py)
 
 ใช้เกมสังคม เล่ม 4 ชุด 1 เป็นต้นแบบ (ธีม รูปน้องแมว เสียง เหมือนกันทุกเกม)
 แล้วเพิ่มบรรทัด "รู้ไหม" อธิบายคำตอบหลังกดยืนยัน
@@ -17,6 +18,7 @@ TEMPLATE = os.path.join(ROOT, "p2/term1/social/book4/g2-social-book4-set1.html")
 sys.path.insert(0, os.path.dirname(__file__))
 from questions import SETS  # noqa: E402
 from questions_book3 import SETS as SETS_BOOK3  # noqa: E402
+from questions_kaew import SETS as SETS_KAEW  # noqa: E402
 
 
 def sub_once(text, old, new):
@@ -88,7 +90,7 @@ def build(base, s):
 def main():
     with open(TEMPLATE, encoding="utf-8") as f:
         base = patch_template(f.read())
-    for s in SETS + SETS_BOOK3:
+    for s in SETS + SETS_BOOK3 + SETS_KAEW:
         build(base, s)
 
 
